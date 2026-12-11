@@ -1,0 +1,1467 @@
+{
+ "work": "讃岐入道集（続国歌大観 底本）",
+ "work_id": "zkt-sanuki-nyudo",
+ "repo": "kumoi-no-fumigura/sanuki-nyudo-shu",
+ "yomi": "さぬきのにゅうどうしゅう",
+ "category": "私家集",
+ "kind": "kashu",
+ "era": "平安後期",
+ "author": "藤原顕綱",
+ "description": {
+  "kind": "私家集（続国歌大観 第二冊）",
+  "era": "平安後期",
+  "author": "藤原顕綱",
+  "desc": "讃岐入道藤原顕綱の家集。底本の見出しに「源顯綱朝臣」と注する。底本の違う本文を「讃岐入道集（群書類従 底本）」として別に収める。"
+ },
+ "editions": [
+  {
+   "pid": "873676",
+   "title": "続国歌大観 歌集部 第二冊",
+   "editor": "松下大三郎 編",
+   "series": "続国歌大観",
+   "publisher": "",
+   "year": 1911,
+   "pages": "",
+   "url": "https://dl.ndl.go.jp/pid/873676"
+  }
+ ],
+ "status": "下校正済み",
+ "license": {
+  "text": "CC0 1.0"
+ },
+ "translation": {
+  "count": 100
+ },
+ "blocks": [
+  {
+   "id": "zkt-sanuki-nyudo-0001",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "ある宮腹の女房の局の前に柳の枝をうゑて見けるによひにきて物語などして歸りにけるつとめてその柳なかりければ夜べの人のとりたるなめり返したべよと責めければかくなむ",
+   "author": "",
+   "text": "靑柳の糸になき名は立に見よくる〳〵人は我ならね共",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0002",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "人々ぐしてしほゆあみにまかりたりしに京より知りたりける女の四位權少將のもとにかく詠みて遺しける",
+   "author": "",
+   "text": "立寄らで音せぬ時は津の國の蘆間の波の心ち社すれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0003",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "少將の返りごと侍りしうはづゝみの紙に書きつけたりし",
+   "author": "",
+   "text": "津國の蘆間の波の我ならば恨みの程に音はしてまし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0004",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "齋院の邊にさぶらひける人の世の中に隱れてあるやうありて思ひがけぬ所にありければ年頃になりて四月賀茂の祭の日葵に書きて遣しける",
+   "author": "",
+   "text": "思ひきやその神山の葵草懸てもよそにならむ物とは",
+   "sachu": "これはあるやうある歌なり故らに詳しくは書かず",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0005",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "年頃語らひける人のこと人に物いひてたえにければ日頃ありてあるやうありて音づれける次でによみて遣しける",
+   "author": "",
+   "text": "心にもかなはぬ物は涙哉わが爲つらき人と知る〳〵",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0006",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "まひびとしてはやうしりたる女の內わたりに隱れてありと聞きて尋ねてよめる",
+   "author": "",
+   "text": "行摺にとふとや人の思らむ山ゐの衣きたるけふとて",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0007",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "はなだなる狩衣をきてある宮腹の女房にあひてまかでけるに雪のいたく降りてつとめてその狩衣の袖をやるとて書きて遣しける",
+   "author": "",
+   "text": "雪かゝるはなだの袖を打拂ひ歸りし程の袂ともみよ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0008",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "風いたく吹きける夜御前に近くうゑさせ給へる萩御覽じにいでさせ給ひて人々歌奉れと仰せられければ宮にて",
+   "author": "",
+   "text": "秋風の萩の下葉を吹返しうらみや露は置き增るらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0009",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "ある宮腹の女房のもとよりなぞ〳〵とてかくいひたる",
+   "author": "",
+   "text": "かひなしや社のみして祈ること無てみそかに成にける哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0010",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "返しかくぞ",
+   "author": "",
+   "text": "みそか迄祈る社のかひなくば神無月とや云べかる覽",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0011",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "二月ばかりに寺に講きゝにまかりたりけるにある宮ばらの女房又車を並べて聞きければ誰ともなくてしきみの葉にかきて遣しける",
+   "author": "",
+   "text": "よそ〳〵にみつの車と思へ共人の心は一つならなむ",
+   "sachu": "講はてゝ人々騷ぎ出でける折につかひ紛れにければ誰とも知らでいみじくねたがりて日頃尋ねければ程へてぞかくと聞きける",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0012",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "三月つごもりがたに文をさし置きて使のにげたりければ人をつけて見すればしろ君のたばかるなりけりかくぞ讀みたる",
+   "author": "",
+   "text": "諸共にいざ尋ねみむ山櫻ちり殘りたる花はありやと",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0013",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "返りごとかくなむ",
+   "author": "",
+   "text": "花見には何かはいざと誘ふらむ勸めし法の折は尋て",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0014",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "と詠みて遣したりければこゝにはよもとあらがひてよめる",
+   "author": "",
+   "text": "まろ橋を跡も定めず渡りては踏違ふるぞ怪かりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0015",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "又返し",
+   "author": "",
+   "text": "荒河は偖もやみなむまろ橋の跡なくは社踏も違へめ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0016",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "山里にまかりけるを今宵はとゞまりてあれととめけれどとゞまらで急ぎかへりてつとめていみじう雪のふりたるに具して歸りし人の許よりとゞめし人今日の雪をいかにといひたれば",
+   "author": "",
+   "text": "泡雪のふるにつけても歎くらむとくるを侘し人の心は",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0017",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "ある所に參りたるにみすのそばより女房の髪いと長くこぼれ出でたるを見て",
+   "author": "",
+   "text": "人知ず思ふ心をかなへなむ神顯れて見えぬとならば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0018",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "いつぞやの殿上の大井の逍遙の歌かき付けたるうらに葦手を人の手ならひにしたりければそこに書きつけたりける",
+   "author": "",
+   "text": "津國の難波のみると思しを和歌の浦にも葦でおひけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0019",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "五月雨の頃よごろ物語などしてあかすをかゝるはよけれどもなき名たつなむわりなきといひければ水無月の朔日の日遣しける",
+   "author": "",
+   "text": "五月雨は無名立田にそぼちつる田子の濡衣けふや干す覽",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0020",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "すみける所の櫻の花を見ていかに世の中を見ける頃にか",
+   "author": "",
+   "text": "雨ふればうき言の葉も茂る世に羨ましくも散る櫻哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0021",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "久しう語らひける人のうき事ありとてたえにける琵琶をかりたりけるそのをりはかへさで年頃ありて思ひがけぬ程に返しおこせたりければよみて遣したりける",
+   "author": "",
+   "text": "忘るなと敎し事はかひ無て引違へたるびはと社みれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0022",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "知りたる人の許より久しく音づれずとて軒におふる草をおこせたれば忘れ草と思ひたるにやとて",
+   "author": "",
+   "text": "是やこの音に聞きつる忘草又こそしらね心ならひに",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0023",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "忍びたる人の文をおこせて人やみるらむとてかく云ひたる",
+   "author": "",
+   "text": "淚川せゝの玉もゝ掻つめし人の水屑になりも社すれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0024",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "掻つめど河のせゞなる玉藻にも人のみるめは有じとを思へ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0025",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "たはぶれ事にて語らふ人の恨みて今はあはじなどいひければ",
+   "author": "",
+   "text": "小蟹のいとか計の言の葉に中かき絕む物とやは思ふ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0026",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "蘇枋色なる貝のちひさきをこれなむ忘貝といふはまことか見知りたりやとて人の見せければ",
+   "author": "",
+   "text": "是やさは人忘れ貝覺束なえこそ白波あまにとはばや",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0027",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "なきことを聞きて人の恨みければかくせといひけるものを人に見せたりと聞きたりけるにや",
+   "author": "",
+   "text": "恨むればみるめ渚と思へ共こはいかなりし蜑の濡衣",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0028",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "ふみ人に見すらむと疑ひける人のふみおこせたるその文を見て返しやるとて",
+   "author": "",
+   "text": "今よりは跡も留めじ濱千鳥淚か磯のみるめなければ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0029",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "人々などよびて和歌よむによばずとて恨みおこせたりければ",
+   "author": "",
+   "text": "紀の國やしらゝの濱の知せねば理り也や和歌の恨は",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0030",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "友だちのあづまの方へまかりけるがかくとも知らでまかりくだりにければよみて遣はす",
+   "author": "",
+   "text": "東路に立日をだにも知せねば衣の關の有かひぞなき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0031",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "語らふ人に五月五日遺す",
+   "author": "",
+   "text": "筑摩江の長くも人を賴む哉けふの菖蒲の妻ならね共",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0032",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "語らふことありて久しうありかぬ頃つねに月もろともにみる人のもとより月のあかき折こそ思ひ出でらるれといひたりければよむ",
+   "author": "",
+   "text": "世中に無らむ後に思出でゝ有明の月を形見ともみよ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0033",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "百和香にくらゝの花をくはふとて詠める",
+   "author": "",
+   "text": "惑はずなくらゝの花の暗き夜に我も焦けもえむ煙は",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0034",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "知りたる人のとほき國へまかるとてあこた瓜をおこせたりければ瓜に書きつけて返しやる",
+   "author": "",
+   "text": "見るからにつらさぞ增るあこた瓜立別行く道と思へば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0035",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "昔はすき物にて歌など詠みけるが年老いて尾張の國鳴海の浦といふ所にすみけるに詠みてとらする",
+   "author": "",
+   "text": "みちの國の岩手や暫しをらましと忍ぶに最ど增る戀哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0036",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "語らふ人の筑紫へまかりけるによみて遣しける",
+   "author": "",
+   "text": "とまらじと思ふ物から別路の心づくしに歎かるゝ哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0037",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "九月十三夜の月の曇りたるをあかゝりきなどあらがふ人の許にいかゞみると云ひにやりたりければかく云ひける",
+   "author": "",
+   "text": "夕霧の立ふたがれる頃なればはるゝをぞ待秋夜の月",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0038",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "語らふ人かぜおこりたりと聞きていかゞといひやりたる返りごとに",
+   "author": "",
+   "text": "今こむと賴め置てし後よりは君まつ風ぞ最ど戀しき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0039",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "といひやりたりける返しに",
+   "author": "",
+   "text": "高砂や立よる波のしげゝれば我をのみやは岸の松風",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0040",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "源氏を人にかりて返しやりける",
+   "author": "",
+   "text": "いかばかり袖のぬれけむ武藏野の若紫の露の消え方",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0041",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "齋院に人々あまた參りてよむに",
+   "author": "",
+   "text": "神垣にさす榊葉のゆふよりも花に心をかくる春かな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0042",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "おなじ心",
+   "author": "",
+   "text": "榊葉のときはならひに櫻花しめの內には散て年へよ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0043",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "但馬の國にあさくらといふ所に石井などをかしくてすきものありける年おいて尼になりて子うまごなどあまたある猶衰へる物ありける事のついでにいひやる",
+   "author": "",
+   "text": "年積て猶住らむあさ倉の里のみるめを刈て我みむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0044",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "おなじ人のあまうれへすとて申し文に櫛のはこをそへたる返しやるとて",
+   "author": "",
+   "text": "返してむ內は床しき筥なれど明て悔しと思もぞする",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0045",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "內わたりにて語らひし人の年頃さとゐして宮仕へもせで五せちの頃かく云ひおこせたる",
+   "author": "",
+   "text": "谷深きみ山隠れに家居して日影をよそに思ひやる哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0046",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "返り言はその程さはる事有りて內へも參らねば",
+   "author": "",
+   "text": "谷深く契りしことの印にや同じ日影をよそに聞くらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0046a",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "同じ頃內わたりにありし時九月十三日の月をもろともにみあかして里居の後同じ十三日の夜よみておこせり",
+   "author": "",
+   "text": "戀しさは恨めしかりし月影の今宵は其ぞ嬉しかりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0047",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "返し",
+   "author": "",
+   "text": "行きずりのよそに見よとや古の山ゐの友きては契し",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0048",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "るゐの大そ北の方になりて下るに御ぞやるとて",
+   "author": "",
+   "text": "色深く染たる旅の唐衣かへらむまでは形見ともみよ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0049",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "年頃かたらふ人の人のめになりてたえて後五せちの頃內わたりにてあひたりしにひかげの絲を解きてとらせて詠みたりける",
+   "author": "",
+   "text": "思へ共ひかげの絲の繰返し絕にし節のつらくも有哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0050",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "一の宮の女房の歌",
+   "author": "",
+   "text": "行きかゝる薄花染の色みれば君よりは又變らざりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0051",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "心淺く染たる絲の色なれば是よりは又いかゞ變らむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0052",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "行懸る跡を詠めし我袖もぬれ乍ら社みすべかりけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0053",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "まだ知ぬ忘られ草と云名をばさは我によりてや知始めける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0054",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "うしとみし心の程はをみ衣九重までぞ隔てられぬる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0055",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "谷川は誰か柵とゞむれば秋はてにける景色なるかな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0056",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "身の程の思知らるゝ世中は跡留むべき心ちやはずる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0057",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "あらがはで心も空に成ぬれば水くむ月の影は離れじ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0058",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "寂しくて雪ふる里の印には人の心のかはるをぞ見る",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0059",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "女御殿女房內裏にて",
+   "author": "",
+   "text": "吹返す風につけても山櫻まだき散りぬる心をも見る",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0060",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "かく許あたり忘るゝ扇には返さむよりは爭で留めし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0061",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "つげてまし今ぞきたると夏衣ひとへに賴む心也せば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0062",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "思ひしる折も有りけり涙河淺き瀨をのみ見せし心に",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0063",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "鵲の橋は雲居の便りまでふみゝし跡もたれか尋ねむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0064",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "その事を思ふともなき片敷の袖こそげさは萎る計に",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0065",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "返してむ見れば中々つらさのみ最ど益田の池の水莖",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0066",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "涙河あけてもみせむ玉くしげ浦島の子が心ゆるさば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0067",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "夜を重ねあくがれはてゝ秋の月思比ぶる心だになし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0068",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "冬深み結ぶ氷柱もこち風の吹し立なば何ならずやば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0069",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "唯にやはかきも絕なむ小蟹の上の空なることつげず共",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0070",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "我が淚忘がたみのめを荒み年つみ敢ずもりも社すれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0071",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "夏衣薄きに變る折しもやなひ〓とふに打ば解べき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0072",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "うきことは露もなかけそ天川ゆき逢せこそ絕はたゆ共",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0073",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "榊葉のさゝでも深く思しを神をば懸て喞たざらなむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0074",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "引懸る妻ならねばぞ菖蒲草忘めにしも分きておふらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0075",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "戀す共涙に色のなかりせば暫しは人に知せざらまし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0076",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "故院の失せさせ給ひたりけるに",
+   "author": "",
+   "text": "乾く間もなき墨染の袂哉くちなば何を形見ともせむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0077",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "賀陽院の歌合に櫻を",
+   "author": "",
+   "text": "花故にかゝらぬ山ぞなかりける心は春の霞ならねど",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0078",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "ほとゝぎす",
+   "author": "",
+   "text": "明る迄待兼山の郭公けふも聞かでやくれむとすらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0079",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "月",
+   "author": "",
+   "text": "岩橋の神の契れるかひもなく隈なく照す秋のよの月",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0080",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "雪",
+   "author": "",
+   "text": "外山には柴の下葉も散はてゝ遠の高根は雪降にけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0081",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "いはひ",
+   "author": "",
+   "text": "君が世はながゐの濱の小れ石の岩根の山と成果る迄",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0082",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "あるものなべを人のこひければ",
+   "author": "",
+   "text": "覺束なつくまの神の爲ならば幾つか鍋の數は入べき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0083",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "水邊款冬",
+   "author": "",
+   "text": "山吹の下行く水は早けれど移れる影は流れざりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0084",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "中將家歌合、くひな",
+   "author": "",
+   "text": "里毎に敲く水雞ぞ聞ゆなる心のとまる宿やなからむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0085",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "戀",
+   "author": "",
+   "text": "紅のこぞめの衣をしたにきむ戀の涙の色かへるやと",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0086",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "鳥羽殿の前栽合きくを",
+   "author": "",
+   "text": "君が代は菊の下行く谷水の流を汲みて千年をぞまつ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0087",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "行末はまだ長月の菊なれば久しき秋の花とこそ見れ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0088",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "萩",
+   "author": "",
+   "text": "秋霧の絕ぬあしたはむら〳〵に萩の錦の見え渡る哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0089",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "萩の葉に露吹むすぶ木枯の音ぞ夜寒になりまさる也",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0090",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "菖蒲",
+   "author": "",
+   "text": "引懸ぬ宿は有じを今日毎にいかに盡せぬ菖蒲なるらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0091",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "我宿の妻にのみかは菖蒲草かゝらぬ宿の聞し無れば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0092",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "藤",
+   "author": "",
+   "text": "時わかぬ松のみどりは紫の藤さく折や夏を知るらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0093",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "きく",
+   "author": "",
+   "text": "秋の夜に雪むらぎゆと見ゆる哉籬に咲ける白菊の花",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0094",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "七夕",
+   "author": "",
+   "text": "七夕の待つる程の苦しさとあかぬ別と孰れまされる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0095",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "孰れをか思增す覽七夕はあふ嬉しさと逢ぬつらさと",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0096",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "七夕に心かばすと思はねど暮行く空の嬉しきはなぞ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0097",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "月",
+   "author": "",
+   "text": "渡つみの底の玉もの口ごとに靡くぞみゆる秋の夜の月",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0098",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "しば",
+   "author": "",
+   "text": "獨ねやいとゞ寂しきさを鹿の朝ふすをゝ萩のうら風",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0099",
+   "pid": "873676",
+   "pages": [
+    92
+   ],
+   "no": null,
+   "kotobagaki": "中宮のますかけはまゆふをとりにおこせむと契りてまつに久しく音せざりければ詠みて遺しける",
+   "author": "",
+   "text": "忘らるゝ我三熊野のはまゆふな何しに人にとへと云けむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-sanuki-nyudo-0100",
+   "pid": "873676",
+   "pages": [
+    92
+   ],
+   "no": null,
+   "kotobagaki": "返し",
+   "author": "",
+   "text": "三熊野の恨み所も無物をとへと契りし程のすぎねば",
+   "sachu": "此本子息道經之家本云々於先考之外家者爲先祖相傳其說等仍閲見及書留之",
+   "poems": [],
+   "jo": ""
+  }
+ ],
+ "poems": [],
+ "catalog": {
+  "work_id": "zkt-sanuki-nyudo",
+  "work": "讃岐入道集（続国歌大観 底本）",
+  "yomi": "さぬきのにゅうどうしゅう",
+  "category": "私家集",
+  "era": "平安後期",
+  "author": "藤原顕綱",
+  "blocks": 101,
+  "chars": 2346,
+  "poems": 101,
+  "yaku": 101,
+  "editions": 1,
+  "updated": "2026-12-11",
+  "updated_at": "2026-12-11T17:38:12+09:00"
+ }
+}
